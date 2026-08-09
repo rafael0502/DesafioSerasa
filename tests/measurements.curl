@@ -1,0 +1,20 @@
+curl -X POST http://127.0.0.1:8080/measurements \
+  -H "Content-Type: application/json" \
+  -H "X-Scale-Auth: t0k3n01" \
+  -d '{"id":"1","plate":"ABC1234","weight":12000.0}'
+curl -X POST http://127.0.0.1:8080/measurements \
+  -H "Content-Type: application/json" \
+  -H "X-Scale-Auth: t0k3n01" \
+  -d '{"id":"1","plate":"ABC1234","weight":12000.1}'
+curl -X POST http://127.0.0.1:8080/measurements \
+  -H "Content-Type: application/json" \
+  -H "X-Scale-Auth: t0k3n01" \
+  -d '{"id":"1","plate":"ABC1234","weight":12000.0}'
+curl -X POST http://127.0.0.1:8080/measurements \
+  -H "Content-Type: application/json" \
+  -H "X-Scale-Auth: t0k3n01" \
+  -d '{"id":"1","plate":"ABC1234","weight":12000.2}'
+curl -X POST http://127.0.0.1:8080/measurements \
+  -H "Content-Type: application/json" \
+  -H "X-Scale-Auth: t0k3n01" \
+  -d '{"id":"1","plate":"ABC1234","weight":12000.1}'

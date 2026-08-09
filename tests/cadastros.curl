@@ -1,0 +1,24 @@
+# 1) Criar filial
+curl -X POST http://127.0.0.1:8080/cadastros/branch \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Filial Centro","location":"Rodovia BR-101, Km 120"}'
+
+# 2) Criar caminhão
+curl -X POST http://127.0.0.1:8080/cadastros/truck \
+  -H "Content-Type: application/json" \
+  -d '{"plate":"ABC1234"}'
+
+# 3) Criar tipo de grão
+curl -X POST http://127.0.0.1:8080/cadastros/grain \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Soja","purchase_price_per_ton":1500.0,"available_tons":40.0}'
+
+# 4) Criar balança autorizada
+curl -X POST http://127.0.0.1:8080/cadastros/scale \
+  -H "Content-Type: application/json" \
+  -d '{"branch_id":1,"name":"Balança Principal","auth_token":"token-balança-123"}'
+
+# 5) Criar transação de transporte
+curl -X POST http://127.0.0.1:8080/cadastros/transaction \
+  -H "Content-Type: application/json" \
+  -d '{"truck_id":1,"grain_type_id":1,"scale_id": 1,"branch_id":1,"tare_kg":7000.0}'
